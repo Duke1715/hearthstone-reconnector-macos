@@ -34,3 +34,7 @@ open 'build/Hearthstone Reconnect.app'
 The build runs the packet and log parser tests. Run `./build/session_test` to test the connection between the app and its helper. To make your own ZIP, run `bash package.sh` after building.
 
 [How the helper works and how to use the command line](README.txt)
+
+## License and credit
+
+[Duke1715](https://github.com/Duke1715) developed the original macOS project. It is licensed under the [Apache License 2.0](LICENSE). If you share a fork or a modified build, preserve the original credit from [NOTICE](NOTICE) as described in section 4 of the license.
