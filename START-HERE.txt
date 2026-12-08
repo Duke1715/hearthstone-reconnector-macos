@@ -1,7 +1,8 @@
-Hearthstone Reconnect 0.3.2 for macOS
+Hearthstone Reconnect 0.3.3 for macOS
 
 Quit any older copy via its menu or Command-Q, then extract the archive
-on the Mac where you play Hearthstone.
+on the Mac where you play Hearthstone. Choose the arm64 ZIP for Apple
+Silicon or the x86_64 ZIP for Intel.
 
 1. Open Hearthstone Reconnect.app. Approve the macOS administrator prompt
    and wait for "Session Authorized." Enter your password in the system

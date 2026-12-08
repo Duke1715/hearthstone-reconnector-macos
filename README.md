@@ -8,7 +8,9 @@ Hearthstone Reconnect puts a small **Reconnect** button over the game. If you ne
 
 ## Install on your Mac
 
-Download the ZIP for Apple Silicon from [Releases](https://github.com/Duke1715/hearthstone-reconnector-macos/releases/latest). Unzip it and open **Hearthstone Reconnect.app**. On launch, macOS asks for an administrator password so the helper can reset the connection later. That approval lasts until you quit the app.
+Download the ZIP for your Mac. Choose **arm64** for Apple Silicon or **x86_64** for Intel. [Releases](https://github.com/Duke1715/hearthstone-reconnector-macos/releases/latest)
+
+Unzip it and open **Hearthstone Reconnect.app**. On launch, macOS asks for an administrator password so the helper can reset the connection later. That approval lasts until you quit the app.
 
 If macOS blocks the downloaded app, see the [first-launch instructions](START-HERE.txt).
 

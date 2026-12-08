@@ -1,9 +1,10 @@
-Hearthstone Reconnect 0.3.2 for macOS
+Hearthstone Reconnect 0.3.3 for macOS
 
 Requirements
 -------------
 The native app targets macOS 12.0 and builds for the Mac's architecture.
 Release packages are ad-hoc signed. See START-HERE.txt for first launch.
+Choose arm64 for Apple Silicon or x86_64 for Intel.
 Hearthstone's IPv4 TCP match connection is supported. IPv6 and UDP are
 outside the scope of this build.
 
