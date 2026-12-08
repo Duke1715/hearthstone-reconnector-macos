@@ -69,6 +69,17 @@ From the repository root on a Mac with Xcode Command Line Tools:
 and --remote IPv4:port. With --reset, exit 0 means the original socket left
 ESTABLISHED, exit 2 means the reset was unconfirmed, and exit 1 is an error.
 
+GitHub builds and releases
+--------------------------
+Pull requests to main and pushes to main build on both Apple Silicon
+(arm64) and Intel (x86_64). Download a build from its Actions run.
+
+To publish a release, update CFBundleShortVersionString and CFBundleVersion
+in build.sh and push the change to main. Once the builds pass, a repository
+admin can push a matching tag such as v0.3.3. GitHub publishes both ZIPs
+and SHA256SUMS.txt after the builds and checks pass. The tag must point to a
+commit on main. Release tags are protected against updates and deletion.
+
 Verification and diagnostics
 ----------------------------
 The developer confirmed that 0.3.1 worked on their laptop. Version 0.3.2
