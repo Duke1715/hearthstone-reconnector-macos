@@ -1,38 +1,36 @@
 # Hearthstone Reconnect for macOS
 
-A native macOS utility with a floating **Reconnect** button that lets Hearthstone re-establish its current match connection. The app can identify the game server from Hearthstone's log and reset the matching local IPv4 TCP connection.
+**English** · [Русский](README.ru.md)
 
-![Compact English settings window and floating Reconnect overlay](docs/compact-ui.png)
+Hearthstone Reconnect puts a small **Reconnect** button over the game. If you need to reconnect during a match, click it to drop the current connection and let Hearthstone reconnect on its own. You can leave the game open the whole time.
 
-The settings screenshot shows example connection data.
+![Hearthstone Reconnect settings and floating button, with example diagnostics](docs/compact-ui.png)
 
-## Quick start
+## Install on your Mac
 
-1. Build the app or open the Apple Silicon release. Quit any older copy first.
-2. Open **Hearthstone Reconnect.app** and approve the macOS administrator prompt. Authorization lasts until you quit the app.
-3. Click **Local Test**. The output should show `PASS` and exit code `0`.
-4. Choose your installed **Hearthstone.app**, start a practice match, and click **Diagnose**. Leave **Local Port** blank for automatic selection. Look for **Server from log** and **Auto-selected**.
-5. Click **Overlay Only**, return to Hearthstone, and click **Reconnect**. Check that the game returns to the same match.
+Download the ZIP for Apple Silicon from [Releases](https://github.com/Duke1715/hearthstone-reconnector-macos/releases/latest). Unzip it and open **Hearthstone Reconnect.app**. On launch, macOS asks for an administrator password so the helper can reset the connection later. That approval lasts until you quit the app.
 
-Drag the overlay by the **Hearthstone** label. Use **⋯** for settings or **Quit** to stop the app and its helper. The **HS ↻** menu can show the overlay again.
+If macOS blocks the downloaded app, see the [first-launch instructions](START-HERE.txt).
 
-If diagnostics show multiple candidates, capture the output and the current `Hearthstone.log`. Use a manual local port only when you have identified the correct connection.
+## Try it in a practice match
 
-## Build and test
+1. Click **Local Test**. If you see `PASS` and exit code `0`, the helper is ready.
+2. Use **Choose Game…** to select your `Hearthstone.app`. Start a practice match, leave **Local Port** blank, and click **Diagnose**. Look for **Server from log** and **Auto-selected** to see which connection the app picked.
+3. Click **Overlay Only**, go back to the game, and click **Reconnect**. Check that you land back in the same match.
 
-Requires macOS 12 or later and Xcode Command Line Tools. The build targets the Mac's architecture and applies an ad-hoc signature.
+Drag the overlay by the **Hearthstone** label. Click **⋯** to reopen settings or use the **HS ↻** menu if you hid the overlay.
+
+If **Diagnose** finds several connections and can't pick one, save the output and the current `Hearthstone.log`. Fill in **Local Port** only if you know which connection belongs to the match. The app supports IPv4 TCP. VPNs and fullscreen mode can affect how it behaves.
+
+## Build from source
+
+On a Mac running macOS 12 or later with Xcode Command Line Tools installed, run this from the repository folder.
 
 ```sh
 bash build.sh
 open 'build/Hearthstone Reconnect.app'
 ```
 
-`build.sh` runs the packet and log parser tests. Run `./build/session_test` to test the local helper protocol without administrator access. Use `bash package.sh` to create a ZIP in `dist/`.
+The build runs the packet and log parser tests. Run `./build/session_test` to test the connection between the app and its helper. To make your own ZIP, run `bash package.sh` after building.
 
-## Current version
-
-**0.3.2** adds a narrower 448 × 334 pt settings window, a 186 × 88 pt floating overlay, and English UI and diagnostics. The connection reset mechanism is the same as in **0.3.1**, which the developer confirmed working on their laptop.
-
-Only IPv4 TCP connections are supported. VPNs and fullscreen modes can affect behavior. The distribution is ad-hoc signed. If macOS blocks launch after extraction, see [START-HERE.txt](START-HERE.txt).
-
-See [README.txt](README.txt) for how the helper works, CLI usage, and diagnostic details. This is an independent utility and is unaffiliated with Blizzard Entertainment.
+[How the helper works and how to use the command line](README.txt)
