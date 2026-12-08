@@ -1,0 +1,31 @@
+Hearthstone Reconnect 0.3.2 for macOS
+
+Quit any older copy via its menu or Command-Q, then extract the archive
+on the Mac where you play Hearthstone.
+
+1. Open Hearthstone Reconnect.app. Approve the macOS administrator prompt
+   and wait for "Session Authorized." Enter your password in the system
+   dialog. The app does not store it.
+2. Click "Local Test" twice. Each run should report PASS and exit code 0
+   without another password prompt.
+3. Click "Choose Game…" and select your installed Hearthstone.app.
+4. In a practice match, click "Diagnose" with "Local Port" left blank.
+   Look for "Server from log" and "Auto-selected." If there is no log
+   match and you see multiple candidates, save the diagnostic output and
+   the current Hearthstone.log. Use a manual port only when you know
+   which connection belongs to the match.
+5. Click "Overlay Only" and return to the game. Drag the panel by its
+   "Hearthstone" label if you want to move it.
+6. Click "Reconnect" and verify that Hearthstone returns to the same match.
+7. Click "⋯" to see the result and copy diagnostics. The "HS ↻" menu can
+   also open Settings or toggle the overlay. "Quit" stops the app and helper.
+
+If the authorization prompt was canceled or the helper disconnected, use
+"Authorize Session…" in Settings to restore the session. Reconnect does
+not open an administrator prompt while you are playing.
+
+The release is ad-hoc signed and is not notarized. If Gatekeeper blocks
+launch after extraction, open System Settings > Privacy & Security and
+use Open Anyway for this app.
+
+See README.txt for details, requirements, and command-line usage.
