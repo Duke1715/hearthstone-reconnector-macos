@@ -2,6 +2,8 @@
 
 **English** · [Русский](README.ru.md)
 
+[Project website](https://duke1715.github.io/hearthstone-reconnector-macos/)
+
 Hearthstone Reconnect puts a small **Reconnect** button over the game. If you need to reconnect during a match, click it to drop the current connection and let Hearthstone reconnect on its own. You can leave the game open the whole time.
 
 ![Hearthstone Reconnect settings and floating button, with example diagnostics](docs/compact-ui.png)

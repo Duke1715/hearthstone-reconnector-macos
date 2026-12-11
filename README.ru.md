@@ -2,6 +2,8 @@
 
 [English](README.md) · **Русский**
 
+[Сайт проекта](https://duke1715.github.io/hearthstone-reconnector-macos/ru/)
+
 Hearthstone Reconnect добавляет маленькую кнопку **Reconnect** поверх игры. Если нужно переподключиться во время матча, нажми её. Утилита разорвёт текущее соединение, а Hearthstone попробует подключиться заново. Саму игру закрывать не нужно.
 
 ![Настройки Hearthstone Reconnect и плавающая кнопка. В окне показан пример диагностики](docs/compact-ui.png)
